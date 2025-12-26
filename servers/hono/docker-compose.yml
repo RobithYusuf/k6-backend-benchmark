@@ -1,0 +1,6 @@
+services:
+  hono-api:
+    build: .
+    ports:
+      - "3010:3010"
+    restart: unless-stopped

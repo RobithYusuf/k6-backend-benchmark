@@ -1,0 +1,6 @@
+services:
+  bun-api:
+    build: .
+    ports:
+      - "3011:3011"
+    restart: unless-stopped

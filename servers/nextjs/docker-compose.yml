@@ -1,0 +1,6 @@
+services:
+  nextjs-api:
+    build: .
+    ports:
+      - "3009:3009"
+    restart: unless-stopped
